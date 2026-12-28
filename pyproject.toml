@@ -9,11 +9,11 @@ description = "A small command line tool that lets a coding agent message you, s
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
-authors = [{ name = "Tommaso G. Bredariol" }]
+authors = [{ name = "lucky-straight" }]
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/tictacguy/telegram-agent"
+Homepage = "https://github.com/lucky-straight/telegram-agent"
 
 [project.scripts]
 telegram-agent = "telegram_agent.cli:main"
