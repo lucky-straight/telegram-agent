@@ -15,7 +15,7 @@ telegram-agent status    # on or off
 Python 3.10 or newer.
 
 ```
-git clone https://github.com/tictacguy/telegram-agent
+git clone https://github.com/lucky-straight/telegram-agent
 uv tool install ./telegram-agent      # or: pipx install ./telegram-agent
 ```
 
