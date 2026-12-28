@@ -9,7 +9,7 @@ description = "A small command line tool that lets a coding agent message you, s
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
-authors = [{ name = "Tommaso G. Bredariol" }]
+authors = [{ name = "tictacguy" }]
 dependencies = []
 
 [project.urls]
